@@ -10,7 +10,7 @@
 
 ## 一、核心入口（我每天主要查看）
 
-- **[personal-knowledge-base]([/shangguand/personal-knowledge-base](https://github.com/shangguand/personal-knowledge-base))（私有）**  
+- **[personal-knowledge-base](https://github.com/shangguand/personal-knowledge-base))（私有）**  
   定位：个人长期知识沉淀总库（中枢仓库）  
   用途：Home Assistant、Awesome 系列、工具类开源项目、学习方法、每日记录  
 
