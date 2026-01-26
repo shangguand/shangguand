@@ -14,15 +14,15 @@
   定位：个人长期知识沉淀总库（中枢仓库）  
   用途：Home Assistant、Awesome 系列、工具类开源项目、学习方法、每日记录  
 
-- **[moxibustion-knowledge](/shangguand/moxibustion-knowledge)（私有）**  
+- **[moxibustion-knowledge](https://github.com/shangguand/moxibustion-knowledge))（私有）**  
   定位：艾灸 / 养生方向的长期知识沉淀库  
   用途：基础理论、辨证论治、穴位经络、案例复盘、内容素材  
 
-- **[Ai-Tools-research](/shangguand/Ai-Tools-research)（私有）**  
+- **[Ai-Tools-research](https://github.com/shangguand/Ai-Tools-research)（私有）**  
   定位：AI 工具与软件流程研究库  
   用途：工具选择标准、使用对比、实操流程、效率优化方案  
 
-- **[sandbox-2026](/shangguand/sandbox-2026)（私有）**  
+- **[sandbox-2026](https://github.com/shangguand/sandbox-2026)（私有）**  
   定位：试验田 / 临时测试区  
   用途：试错、验证、随手记录（验证后再迁移至正式仓库）  
 
@@ -38,10 +38,10 @@
 
 ## 三、历史与配置类仓库（保留存档）
 
-- **[github-config-2021](/shangguand/github-config-2021)（公开）**  
+- **[github-config-2021](https://github.com/shangguand/github-config-2021)（公开）**  
   定位：GitHub 使用配置与相关文档记录  
 
-- **[github-origin-2019](/shangguand/github-origin-2019)（公开）**  
+- **[github-origin-2019](https://github.com/shangguand/github-origin-2019)（公开）**  
   定位：早期仓库与历史资料存档  
 
 ---
