@@ -30,7 +30,7 @@
 
 ## 二、专项项目（独立工程仓库）
 
-- **[moxibustion-device-design](/shangguand/moxibustion-device-design)（私有）**  
+- **[moxibustion-device-design](https://github.com/shangguand/moxibustion-device-design))（私有）**  
   定位：艾灸相关器具与工具的设计工程仓库  
   用途：结构方案、3D 模型、材料选择、BOM、加工相关文档  
 
