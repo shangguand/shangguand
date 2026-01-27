@@ -6,7 +6,20 @@
 
 所有仓库均有明确分工，避免混乱，方便长期沉淀、复用与扩展。
 
----
+## 🔥 我的长期研究入口（Awesome 系列）
+
+### 🌍 Awesome 总索引（必看）
+- ⭐ Awesome Lists 总导航  
+  https://github.com/sindresorhus/awesome
+
+### 🎬 内容 / 工具 / 创作方向（重点）
+- Awesome Media（视频 / 音频 / 流媒体）
+- Awesome Writing（写作 / 编辑）
+- Awesome Design（设计工具）
+- Awesome AI Tools（AI 工具）
+
+> 说明：以上均为“别人已长期筛选、社区验证过的高质量工具与资源清单”，作为我的长期学习与工具来源。
+
 
 ## 一、核心入口（我每天主要查看）
 
